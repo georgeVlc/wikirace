@@ -1,0 +1,128 @@
+{
+  "status": "frozen",
+  "version": "g6",
+  "architecture": "graph-aware supervised nodewise MLP (no neural message passing)",
+  "implementation": "projected",
+  "model_sha256": "1c982a0a11efcd55544ed5ad116ceb5e93cb99e5364e3cf1e65ed63a9334fc7a",
+  "runtime": {
+    "torch": "2.7.1+cu118",
+    "numpy": "2.2.6",
+    "threads": 1,
+    "device": "cpu"
+  },
+  "selection": "G5A selected by warm-only predefined rule before cold results; no further model selection",
+  "weights": {
+    "beta": 1,
+    "gamma": 25
+  },
+  "max_clicks": 30,
+  "timeout": 120,
+  "code_sha256": {
+    "approaches/classical/solver.py": "0699e055033fb79871360ef2af490568851ce158786bc6e585f5a86f253fc6f9",
+    "approaches/graph_ml/__main__.py": "fbbc3cfbb45848468a985b681e74dd7cbc8dd9ea168001161fddd3d89c0d3ce0",
+    "approaches/graph_ml/batched.py": "666dd1b68a2df8c8a0961ee3aba6e6a2164fad7fb9d78f3bf587e646b8ec091d",
+    "approaches/graph_ml/calibration.py": "ec2c5b50eb738d76f67dda8f9a1c68504ca5440110accc5c439aacded8ee438b",
+    "approaches/graph_ml/cleanup.py": "ced0e0b71ead08f60f6a33d36be5a74bad468da826db5989ca9fd911b3edd177",
+    "approaches/graph_ml/fusion.py": "a7f43f0679c9b87a6dc6df7048eea98e8627f95f99c8d14eecef15f186219dcd",
+    "approaches/graph_ml/g1.py": "cb240f98e562bbbe296d0a15ad54c230b865471f9090f1275ab39305da0e47f3",
+    "approaches/graph_ml/g3.py": "7b1f75c6225903ef7aa1f519fd7bec32bc6672d2302689a1193a7ba1dff366c0",
+    "approaches/graph_ml/g4.py": "dafdc1a64f4ca55e4bf32afdc5c2efb1bc9b7caf26ce15b93a8b17e29bab6c5e",
+    "approaches/graph_ml/g5.py": "36fde24aba686746730f437404bac320db8872644c1ed3a45c7e4e8f8e9e99ea",
+    "approaches/graph_ml/g6.py": "7e8abb47f04de551c9a94a3634f7af2263973115d04fbd95c3559eb20d9a0be5",
+    "approaches/graph_ml/model.py": "eab59303c1fa5e6b84f2189e90eab51658d3570969a0a7c038f82ed37ff9c302",
+    "approaches/graph_ml/model_g5.py": "e4647ca2accdecdb2d836679b993c2a42387cf522f2c060b25996d52872d189f",
+    "approaches/graph_ml/optimized.py": "5bff13242cef61392b4772f74dad9e1cea2bae9cd308dffa168eb01ab6d01449",
+    "approaches/graph_ml/selected_g5a.json": "8d906cffbb606e5e242f78a163e1583a3263dc2b645d0f521a67fa888bb08744",
+    "approaches/graph_ml/solver.py": "314b6a0d7390ae7b47ce82f24d18c364467bd9871d64552fb11c44cfdb6684be",
+    "approaches/graph_ml/training.py": "37c761c79501bc58397b3e9c6a5f37014e77b3124523db98d86811215102ffce",
+    "approaches/graph_ml/training_g4.py": "d565ae5d172ade6a132bf0d5cada5ff8879c2718523ec54d62ff77a1d414e356",
+    "approaches/graph_ml/training_g5.py": "bb21cc8143a2d7a47b3a8e42ee92c2b696720595846d4f4f1ba05d5624025534",
+    "approaches/llm/__main__.py": "acacf4df1b38a049192cf277ef7c40367aeb7d3f42ce34eb0308462865bdd197",
+    "approaches/llm/agent.py": "cb4cf7dd41b5e4255a16a856fc83b308b497cc3dfc567893c7da9798ab82a18a",
+    "approaches/llm/frozen.json": "34949eecab1f9043080756f89da3a80036de8e107a30ad83a265fac6e42e6a46",
+    "wikirace/__init__.py": "d7605c896e57018862509025ff4bac027f78890dc6f00577e50c8f28ebbe0a73",
+    "wikirace/__main__.py": "671334675db4f4c1e363c24733bcefa176836fbf9cf24ab91117ffbe6c15177d",
+    "wikirace/data.py": "45b352a78f0e9cd588e60ba24072fc4a15540043352f9704f374ba1a5239d7d2",
+    "wikirace/embeddings.py": "0e256fbd76c1b3f466b8dbb06e358e542f98731fb9a3a0a0d4eed2457d945c75",
+    "wikirace/environment.py": "843acf8cfb969c837e7878ac951090187afd2e6df5c450b001e6bc72f92cb98c",
+    "wikirace/final_gate.py": "d21ad5c23bec3209f7a5af8a3072b1262de224f815c68c162d969752989f63a5",
+    "wikirace/oracle.py": "55bfa65e8c998696f04b6b52588b95e7132aeb38981602292186565f09a6ae8e",
+    "wikirace/protocol.py": "5da38dcdc130965929cbbc8404d2a35b09cc10eda987a5308133ccb5f602b4ca",
+    "wikirace/routing.py": "1cd94fbccb096e38938a2645683c864882a8ef955bcee2582e07e237ed96b211",
+    "wikirace/runner.py": "64543e9a41f276914b6369927f54d5c1e8ff28ee1410f17a06307c0c98a2f635",
+    "wikirace/splits.py": "dcb381e8cee007ef92f9d6430db953a50904d2bb0b4ad70338b961db9a45e88a"
+  },
+  "file_sha256": {
+    "data/splits.json": "eda1f2b81c3f3c453739a33a9ab3cd00a7d744c288fb7ed9530ae29f9cc01685",
+    "approaches/graph_ml/input/model_g5a.npz": "1c982a0a11efcd55544ed5ad116ceb5e93cb99e5364e3cf1e65ed63a9334fc7a",
+    "approaches/graph_ml/output/g6_validation.json": "890f51f0801cdc40447b6107adb12cef0425219d4e2813aa30025b2bc5c491ff",
+    "approaches/classical/input/val_warm.npz": "8cae82fbc5d021dc7a0b43b17d7ab5a736a0f6ab98797c566ab3ebb960b6f93c",
+    "approaches/classical/input/val_cold.npz": "cea18cd7d27883c6a522dd57655fcdc18dad6931c46378e0382c47d58988e9fd",
+    "approaches/graph_ml/output/val_warm_g5a_b1_s25_cpu_n1.json": "b9573d497d5a1e86009ff18048b3756c349efcff8c431e83b5eaac896706c466",
+    "approaches/graph_ml/output/val_warm_g5a_b1_s25_cuda_n16.json": "f85c2f58c7f9b43a0cb301ce760d2126c40b59a23990cebb3f687e974c496b22",
+    "approaches/graph_ml/output/val_cold_g5a_b1_s25_cuda_n16.json": "407501b2de61736432c46d4974ef1eb4e251fa1f10492fae7f2a104a6aa87e7a",
+    "approaches/graph_ml/output/val_cold_g6_reference_cpu_n1.json": "2019a275af6877aa1b68752defc4c1a00af5eb9c32122a5c5c252b1affd5f22b",
+    "approaches/graph_ml/output/val_warm_g6_projected_cpu_n1.json": "ce2786d98687e9a5e997a381a675693de273a5769de93ed03ae309107dabfdd3",
+    "approaches/graph_ml/output/val_cold_g6_projected_cpu_n1.json": "6957e996ff6c2b4f4b1dbc88417e20291fe37dbff96fccfcf8ef5915dec39e17"
+  },
+  "validation": {
+    "val_warm": {
+      "games": 1000,
+      "identical_routes": 1000,
+      "identical_outcomes": 1000,
+      "identical_records": 1000,
+      "passed": true,
+      "memory_expected": 40,
+      "memory_samples": [
+        40,
+        40
+      ],
+      "first_differences": [],
+      "report": "approaches/graph_ml/output/val_warm_g6_projected_cpu_n1.json",
+      "overall": {
+        "games": 1000,
+        "success_rate": 0.592,
+        "optimality_rate": 0.169,
+        "average_path_length": 7.643581081081081,
+        "optimality_gap": 4.08445945945946,
+        "path_stretch": 2.208936615186615,
+        "mean_nodes_explored": 17.186,
+        "mean_seconds": 0.02479794955300349,
+        "mean_peak_python_bytes": 850244.7,
+        "memory_samples": 40,
+        "gameplay_wall_seconds": 24.805901753024045,
+        "amortized_seconds": 0.024805901753024044,
+        "games_per_second": 40.31298720588102
+      }
+    },
+    "val_cold": {
+      "games": 1000,
+      "identical_routes": 1000,
+      "identical_outcomes": 1000,
+      "identical_records": 1000,
+      "passed": true,
+      "memory_expected": 40,
+      "memory_samples": [
+        40,
+        40
+      ],
+      "first_differences": [],
+      "report": "approaches/graph_ml/output/val_cold_g6_projected_cpu_n1.json",
+      "overall": {
+        "games": 1000,
+        "success_rate": 0.531,
+        "optimality_rate": 0.136,
+        "average_path_length": 8.133709981167609,
+        "optimality_gap": 4.7175141242937855,
+        "path_stretch": 2.4799143574567304,
+        "mean_nodes_explored": 18.834,
+        "mean_seconds": 0.029133402515000854,
+        "mean_peak_python_bytes": 1339792.925,
+        "memory_samples": 40,
+        "gameplay_wall_seconds": 29.1414389859965,
+        "amortized_seconds": 0.029141438985996502,
+        "games_per_second": 34.31539535437957
+      }
+    }
+  }
+}

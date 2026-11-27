@@ -1,0 +1,36 @@
+{
+  "graph_sha256": "0b4377f22f22a8ae2de950e0509199883de40d4e50717e02856a1d6ccf7ee614",
+  "assets": {
+    "splits.json": "eda1f2b81c3f3c453739a33a9ab3cd00a7d744c288fb7ed9530ae29f9cc01685",
+    "model_g5a.npz": "1c982a0a11efcd55544ed5ad116ceb5e93cb99e5364e3cf1e65ed63a9334fc7a",
+    "test_warm.npz": "8cae82fbc5d021dc7a0b43b17d7ab5a736a0f6ab98797c566ab3ebb960b6f93c",
+    "test_cold.npz": "20f95779f27272743102add0ea5c2269ca7e6f73339e4b504825fc122766e10a"
+  },
+  "original_freeze_sha256": "4ee3e1f6c0c04f03c41d93518f2f2633b475e654915d8112869313f27f8255d9",
+  "reference_sha256": {
+    "graph_ml_warm.json": "62e47bea738946cd5023853b7a32ae88bb704b87fd1a4bc78713e9cc3ab77618",
+    "llm_warm.json": "770309d0a69cdad564fedf9942fa66c3cf0b021e1fcde2877e1f919d5a63fca2",
+    "llm_cold.json": "241896fdd7d43f6b2ea88cd96a368b8fdc0c8354f4a575564cbb151c36b66d0f",
+    "subset_plan.json": "d0791c011f060a39f8b2cb6b61c9176a7d5b2887470cba44b23012a77e4e9903",
+    "graph_ml_cold.json": "b4b7a6b2040a8fb91a50dbc4fd8daed6bbf3c4fa93af1c410a37ab88369f725b",
+    "classical_warm.json": "5efa772aa06b8dba39d5210fd0de34f349e583b7a7342d31ebd23cffc613e69f",
+    "original_freeze.json": "4ee3e1f6c0c04f03c41d93518f2f2633b475e654915d8112869313f27f8255d9",
+    "classical_cold.json": "f08aff3b8405352a985629b2c1fcb827d45d749459139f9117e72f17b8f19266"
+  },
+  "release_source_sha256": {
+    "solvers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "solvers/classical.py": "0699e055033fb79871360ef2af490568851ce158786bc6e585f5a86f253fc6f9",
+    "solvers/graph_ml.py": "9564ecad3ed69d267ad17acc8625298ba71b7af200bfdd434e2b5dbcac902e3a",
+    "solvers/llm.py": "cb4cf7dd41b5e4255a16a856fc83b308b497cc3dfc567893c7da9798ab82a18a",
+    "wikirace/__init__.py": "d7605c896e57018862509025ff4bac027f78890dc6f00577e50c8f28ebbe0a73",
+    "wikirace/__main__.py": "282f2847e16bf2368a3f8f49044cb2282c69d579cc0cb3295de211ba9e5eb900",
+    "wikirace/data.py": "45b352a78f0e9cd588e60ba24072fc4a15540043352f9704f374ba1a5239d7d2",
+    "wikirace/embeddings.py": "bad8a7ebcadbac61f90e8749898fbac7cffe5b4adf3f1f5eec186ba417988544",
+    "wikirace/environment.py": "843acf8cfb969c837e7878ac951090187afd2e6df5c450b001e6bc72f92cb98c",
+    "wikirace/oracle.py": "55bfa65e8c998696f04b6b52588b95e7132aeb38981602292186565f09a6ae8e",
+    "wikirace/protocol.py": "5da38dcdc130965929cbbc8404d2a35b09cc10eda987a5308133ccb5f602b4ca",
+    "wikirace/routing.py": "1cd94fbccb096e38938a2645683c864882a8ef955bcee2582e07e237ed96b211",
+    "wikirace/runner.py": "64543e9a41f276914b6369927f54d5c1e8ff28ee1410f17a06307c0c98a2f635",
+    "wikirace/splits.py": "306e108aed8f234b329b9bdc770888639cf5985588c4ecf14fb3706efede5512"
+  }
+}

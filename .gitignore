@@ -1,0 +1,7 @@
+.venv*/
+__pycache__/
+*.py[cod]
+assets/raw/
+results/runs/
+analysis/reproduced/
+*.tmp
