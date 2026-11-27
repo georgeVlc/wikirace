@@ -4,7 +4,6 @@ import hashlib
 import json
 from pathlib import Path
 import random
-import shutil
 from . import data, splits, embeddings
 from .oracle import reverse, distances
 from .runner import play, evaluate, summarize, print_event
@@ -28,33 +27,11 @@ def provenance():
 def require_asset(name):
     p=ASSETS/name
     if not p.is_file():
-        raise FileNotFoundError(f'Missing {p}. Run import-assets from the original repository; see README.')
+        raise FileNotFoundError(f'Missing {p}. Restore the verified asset from the published repository.')
     if digest(p)!=provenance()['assets'][name]:
         raise ValueError(f'Asset hash mismatch: {p}')
     return p
 
-
-def import_assets(old):
-    """Copy only the original final assets, after verifying the published hashes."""
-    old=Path(old).expanduser().resolve()
-    sources={'splits.json':old/'data/splits.json','model_g5a.npz':old/'approaches/graph_ml/input/model_g5a.npz',
-             **{f'test_{s}.npz':old/f'approaches/classical/input/test_{s}.npz' for s in SPLITS}}
-    for name,p in sources.items():
-        if not p.is_file() or digest(p)!=provenance()['assets'][name]:
-            raise ValueError(f'Missing or incorrect original asset: {p}')
-        target=ASSETS/name
-        if target.exists() and digest(target)!=digest(p): raise ValueError(f'Refusing to overwrite {target}')
-    raw=old/'data/raw'
-    if all((raw/n).is_file() for n in ('articles.tsv','links.tsv')):
-        graph=data.load(raw)
-        if data.fingerprint(graph)!=provenance()['graph_sha256']: raise ValueError('Original dataset hash mismatch')
-        dest=ASSETS/'raw'; dest.mkdir(exist_ok=True)
-        for n in ('articles.tsv','links.tsv'):
-            if (dest/n).exists() and digest(dest/n)!=digest(raw/n): raise ValueError(f'Refusing to overwrite {dest/n}')
-            shutil.copyfile(raw/n,dest/n)
-    for name,p in sources.items():
-        if not (ASSETS/name).exists(): shutil.copyfile(p,ASSETS/name)
-    print('Exact final assets imported. No original files changed.')
 
 
 def check_reference():
@@ -155,7 +132,6 @@ def benchmark(method,split,g,tasks,manifest,factory,cfg):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__); sub=p.add_subparsers(dest='command',required=True)
-    imp=sub.add_parser('import-assets'); imp.add_argument('original_repo')
     sub.add_parser('download'); sub.add_parser('check')
     for cmd in ('demo','benchmark'):
         q=sub.add_parser(cmd); q.add_argument('--method',choices=METHODS,required=True); q.add_argument('--split',choices=SPLITS,default='warm')
@@ -163,7 +139,6 @@ def main():
             q.add_argument('--index',type=int,default=0); q.add_argument('--count',type=int,default=1,help='Number of consecutive fixed tasks to demonstrate'); q.add_argument('--source'); q.add_argument('--target'); q.add_argument('--delay',type=float,default=0.)
         else: q.add_argument('--all-splits',action='store_true')
     args=p.parse_args()
-    if args.command=='import-assets': import_assets(args.original_repo); return
     if args.command=='download': data.fetch(ASSETS/'raw'); return
     if args.command=='check':
         check_reference()
